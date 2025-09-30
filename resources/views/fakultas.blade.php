@@ -8,11 +8,11 @@
             margin: 20px 0;
         }
         table, th, td {
-            border: 1px solid black;
+            border: 1px purple;
         }
         th {
             font-weight: bold;
-            background-color: #f2f2f2;
+            background-color: #f7f7f7;
             text-align: center;
         }
         th, td {
