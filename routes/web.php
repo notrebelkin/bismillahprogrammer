@@ -13,7 +13,7 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/fakultas', function () {
+/*Route::get('/fakultas', function () {
     $fakultas = [
         ['kode' => 'FRI', 'nama_fakultas' => 'Fakultas Rekayasa Industri'],
         ['kode' => 'FTE', 'nama_fakultas' => 'Fakultaas Teknik Elektro'],
@@ -24,3 +24,4 @@ Route::get('/fakultas', function () {
     ];
     return view('fakultas', ['fakultas' => $fakultas]);
 });
+*/
